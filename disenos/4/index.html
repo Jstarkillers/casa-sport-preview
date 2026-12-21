@@ -1,4 +1,4 @@
-<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Casa SPORT · Minimal blanco</title>
+<!doctype html><html lang=es><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Casa SPORT · Minimal blanco</title><link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
 @font-face{font-family:B;src:url(../../barlow.ttf)}*{box-sizing:border-box}body{margin:0;background:#faf8f2;color:#20271e;font:15px Inter,Arial,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button,select,input{font:inherit;background:none;border:1px solid #bbbcb2;border-radius:40px;padding:12px 19px}button:hover,.on,.dark{background:#20271e;color:white}header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}header,footer{padding:18px 6%}nav{gap:36px;font-size:14px}.logo{font:32px B;letter-spacing:-1px}.logo i{color:#bc4623}small{font: bold 11px Inter,Arial;letter-spacing:2px;text-transform:uppercase}.hero{position:relative;overflow:hidden;background:#ba4623;color:#fff9e9;padding:64px 6%}.hero svg{position:absolute;width:100%;height:100%;inset:0}.copy{position:relative}h1,h2,h3{font:normal 112px/.88 B;text-transform:uppercase;margin:24px 0;letter-spacing:-.025em}h2{font-size:62px}h3{font-size:36px}p{line-height:1.55}.cta{display:inline-block;background:#e6f668;color:#20271e;padding:16px 26px;border:0;border-radius:50px;font-weight:bold;margin-top:14px}.cta:hover{background:white;color:#222}section{padding:38px 6%}#filters{display:flex;gap:9px;flex-wrap:wrap;margin:5px 0 30px}#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:38px 20px}.pic{background:#efeee8;position:relative;border-radius:8px;display:grid;place-items:center;aspect-ratio:1.12}.pic img{width:86%;height:86%;object-fit:contain;position:absolute;mix-blend-mode:multiply}.plus{position:absolute;right:12px;bottom:12px;background:white;color:#222;border-radius:50%;padding:6px 12px;font-size:22px}article{cursor:pointer}article:hover .plus{background:#e6f668}article p{margin:13px 0 7px}#club,footer{background:#222c20;color:#faf8f2}#club{padding-block:70px;margin-top:45px}footer{border-top:1px solid #ffffff44;font-size:13px}dialog{border:none;color:inherit;background:#faf8f2;width:min(480px,100%);max-width:100%;height:100dvh;max-height:100dvh;margin:0 0 0 auto;padding:30px}dialog::backdrop{background:#15191080}.close{float:right;padding:5px 12px;font-size:22px}dialog h2{font-size:44px;margin:6px 0 28px}dialog .pic{clear:both}dialog .cta,input:not([type=radio]){width:100%;margin-block:10px}.item{padding:22px 0;border-top:1px solid #ccc;display:flex;gap:18px;font-size:14px}.item img{width:95px;height:108px;object-fit:contain;mix-blend-mode:multiply}.item button{padding:4px 10px}label{display:block;margin:16px 0}#sum{margin:25px 0;font-size:20px}
 @media(max-width:760px){nav{display:none}.hero{padding:36px 5% 170px}.hero svg{width:770px;height:330px;inset:auto -82px -50px auto;mask-image:linear-gradient(transparent,#000 30%)}.logo{font-size:26px}header{position:sticky;top:0;background:#faf8f2;z-index:2}#tienda{scroll-margin-top:74px}header,section,footer{padding:18px 5%}h1{font-size:76px;margin:20px 0}h2{font-size:42px}small{font-size:9px;letter-spacing:1.2px}#grid{grid-template-columns:1fr 1fr;gap:25px 12px}button,select{font-size:13px;padding:10px 13px}#filters{gap:6px;margin-bottom:18px}footer{flex-wrap:wrap}dialog{padding:20px}.plus{font-size:16px;padding:4px 9px;right:5px;bottom:5px}}
@@ -85,11 +85,55 @@ h2,#tienda h2{font-size:34px}
 
 .art img{filter:url(#paper);mix-blend-mode:normal}
 
+/* ===== Dirección de arte · capa común ===== */
+.logo{display:flex;align-items:center;white-space:nowrap}
+.logo .marca{height:64px;width:auto;display:block}
+header{padding-block:10px}
+.logo.badge{background:#0d2a1e;border-radius:14px;padding:7px 16px 5px}
+.logo.badge .marca{height:54px}
+#club{display:flow-root}
+.clubseal{float:right;width:clamp(130px,17vw,230px);aspect-ratio:1;border-radius:50%;margin:0 0 20px 5%}
+#total{white-space:nowrap}
+article b,#sum b,#price{font-variant-numeric:tabular-nums}
+article p{text-wrap:balance}
+footer{font-size:13px}
+:focus-visible{outline:2px solid #ff6a13;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:760px){.logo .marca{height:50px;width:auto}header{padding-block:10px}.logo.badge{padding:5px 12px 4px;border-radius:12px}.logo.badge .marca{height:42px}.clubseal{float:none;display:block;width:112px;margin:0 0 18px}footer{flex-direction:column;text-align:center;gap:9px;padding-block:22px}#tienda .row{flex-wrap:wrap;gap:2px 16px}#tienda .row h2{margin-bottom:6px}}
+
+/* ===== 4 · Minimal blanco ===== */
+:root{--paper:#fff;--ink:#111;--accent:#0d2a1e;--label:#d4f20a;--tile:#f4f4f2}
+body,h1,h2,h3{font-family:Inter,Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;border-bottom:1px solid #e6e6e2}
+header .dark{background:#0d2a1e;color:#fff;border-color:#0d2a1e}
+header .dark:hover{background:#d4f20a;color:#0d2a1e;border-color:#d4f20a}
+.hero{margin:0;flex-direction:row;background:#fefefe url(../../img/hero_4.jpg) right center/auto 100% no-repeat;min-height:clamp(420px,40vw,620px);border-bottom:1px solid #e6e6e2}
+.copy{width:52%;padding-left:5%}
+h1{font-weight:800;letter-spacing:-.05em;line-height:.96;font-size:clamp(56px,7vw,112px)}
+h2,h3{letter-spacing:-.04em}
+.hero small{display:flex;align-items:center;gap:12px;color:#6b6f6a}
+.hero small i{font-style:normal;background:#ff6a13;color:#fff;padding:5px 9px;border-radius:3px;letter-spacing:.14em}
+.hero p{color:#555a55;font-size:18px;max-width:27em}
+.cta{transition:background .2s,color .2s}
+.cta:hover{background:#d4f20a;color:#0d2a1e}
+article p{color:#333;margin:14px 0 4px}
+article b{font-weight:600}
+.plus{opacity:0;transform:translateY(6px);transition:.2s;background:#0d2a1e;color:#d4f20a}
+article:hover .plus,article:focus .plus{opacity:1;transform:none;background:#0d2a1e;color:#d4f20a}
+#socios,#club,footer{background:#0d2a1e;color:#fff}
+#socios small,#club small{color:#d4f20a}
+#club .cta,#socios .cta{background:#d4f20a;color:#0d2a1e}
+#club .cta:hover,#socios .cta:hover{background:#fff}
+#filters button{font-size:15px}
+#filters .on,#filters button:hover{border-bottom-color:#ff6a13}
+.times button.on,.times button:enabled:hover{background:#d4f20a;color:#0d2a1e}
+@media(hover:none){.plus{opacity:1;transform:none}}
+@media(max-width:760px){header{padding-block:10px}.hero{flex-direction:column;align-items:stretch;min-height:0;padding-bottom:300px;background-size:620px 310px;background-position:right bottom}.copy{width:100%;padding:30px 5% 0}h1{font-size:15vw}.hero small{font-size:10px}.hero p{font-size:16px}}
 </style><svg width="0" height="0" style="position:absolute"><filter id="paper" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -5 -5 -5 14.8 0"/></filter></svg>
-<header><a class=logo href="#">Casa Sport</a><nav><a href="#tienda" onclick="render()">Tienda</a><a href="#tienda" onclick="render(7)">Pádel</a><a href="#socios">Socios</a><a href="#reserva">Reservar</a><a href="#club">Contacto</a></nav><button class=dark onclick="cart()">Carrito　<span id=count>0</span></button></header>
+<header><a class="logo badge" href="#"><img class=marca src="../../img/casasport_marca.svg" alt="Casa SPORT · Tienda de tenis y pádel"></a><nav><a href="#tienda" onclick="render()">Tienda</a><a href="#tienda" onclick="render(7)">Pádel</a><a href="#socios">Socios</a><a href="#reserva">Reservar</a><a href="#club">Contacto</a></nav><button class=dark onclick="cart()">Carrito　<span id=count>0</span></button></header>
 <div class=hero>
- <div class=copy><small>ASICS　 /　 TENIS</small><h1>Gel Resolution<br>X Clay</h1><p>Bright Rose Cream · $139.990</p><a class=cta href="#tienda" onclick="detail(P.findIndex(x=>x[0]===155));return false">Ver producto</a></div>
- <div class=art><img alt="" src="../../img/155.webp"></div>
+ <div class=copy><small><i>Tienda oficial</i>Club de Tenis Casa Terracota</small><h1>Todo para<br>tu juego.</h1><p>Raquetas, zapatillas, pelotas y palas de pádel por encargo, con precios en pesos chilenos.</p><a class=cta href="#tienda">Ver la tienda</a></div>
+ 
 </div>
 <section id=tienda><div class=row><h2>Comprar por categoría</h2><small id=total></small></div><div id=filters></div><div id=grid></div></section>
 
@@ -110,7 +154,7 @@ h2,#tienda h2{font-size:34px}
 <tr><td>#1046</td><td>Antonia S.</td><td>Mochila Yonex Team</td><td>$55.992</td><td><span>Pedido al proveedor</span></td></tr>
 <tr><td>#1045</td><td>Diego M.</td><td>Pelotas Tilki Zenit</td><td>$7.990</td><td><span>Entregado</span></td></tr>
 </tbody></table><a class=cta href="#tienda">Volver a la tienda →</a></section>
-<section id=club><small>Victoria · La Araucanía</small><h2>Club de Tenis<br>Casa Terracota</h2><p>Dos canchas de arcilla en Victoria. Pide tu equipamiento a través del club.<br>Confirmamos disponibilidad y plazo de entrega antes del pago.</p><button class=cta onclick="show('WhatsApp','El número de contacto del club está pendiente de confirmación.')">Contactar por WhatsApp　↗</button></section>
+<section id=club><img class=clubseal src="../../img/logo_club.png" alt="Sello del Club de Tenis Casa Terracota · Victoria · Tenis en arcilla"><small>Victoria · La Araucanía</small><h2>Club de Tenis<br>Casa Terracota</h2><p>Dos canchas de arcilla en Victoria. Pide tu equipamiento a través del club.<br>Confirmamos disponibilidad y plazo de entrega antes del pago.</p><button class=cta onclick="show('WhatsApp','El número de contacto del club está pendiente de confirmación.')">Contactar por WhatsApp　↗</button></section>
 <footer><a href="#panel">Panel de pedidos</a>Desarrollado por Jesús Rojas · Lumius<a href="#">Volver arriba ↑</a></footer>
 <dialog id=d></dialog>
 <script>
