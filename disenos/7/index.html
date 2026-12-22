@@ -179,7 +179,36 @@ th{background:#0d2a1e}th,td{border-color:#1b3a2b}
 #club .clubfoto img{float:none!important;width:100%!important;margin:0!important;display:block;border-radius:10px!important;aspect-ratio:16/10;object-fit:cover;box-shadow:0 24px 60px #0008}
 #club .clubfoto figcaption{position:absolute;left:14px;bottom:14px;background:#07130Dcc;color:#D4F20A;font:600 11px Inter,Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:8px 12px;border-radius:4px}
 @media(max-width:760px){#club{grid-template-columns:1fr}#club .clubfoto{grid-column:1;grid-row:auto;margin-bottom:18px}}
-</style><svg width="0" height="0" style="position:absolute"><filter id="paper" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -5 -5 -5 14.8 0"/></filter></svg>
+
+/* ===== Efectos premium: degradados, aparición al hacer scroll, profundidad y visor 360 ===== */
+#club,footer{background:radial-gradient(900px 420px at 88% 0%,#D4F20A14,transparent 60%),radial-gradient(700px 380px at 0% 100%,#FF6A1312,transparent 62%),linear-gradient(180deg,#0D2A1E 0%,#07130D 78%,#040A07 100%)!important}
+footer{background:#040A07!important}
+.score{background:linear-gradient(90deg,#07130D,#0D2A1E 30%,#0D2A1E 70%,#07130D)!important}
+#grid article{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s ease;border-radius:10px}
+#grid article img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+#grid .plus{transition:background .25s,color .25s,transform .25s}
+@media(hover:hover){#grid article:hover{transform:translateY(-8px);box-shadow:0 26px 44px -22px #0D2A1E66,0 4px 10px -6px #0D2A1E33}#grid article:hover img{transform:scale(1.06) translateY(-4px)}#grid article:hover .plus{background:#D4F20A;color:#0D2A1E;transform:scale(1.12)}}
+#grid article:focus-visible,.dep:focus-visible,#giro .visor:focus-visible{outline:3px solid #FF6A13;outline-offset:3px}
+#giro{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;margin-top:0;padding:72px 7%;color:#F7F3E8;overflow:hidden;isolation:isolate;background:radial-gradient(520px 300px at 8% 0%,#FF6A1318,transparent 65%),radial-gradient(700px 500px at 100% 100%,#D4F20A0d,transparent 60%),linear-gradient(135deg,#0D2A1E 0%,#07130D 55%,#030806 100%)}
+#giro .visor:before{content:"";position:absolute;inset:7%;border-radius:50%;z-index:-1;background:radial-gradient(circle at 38% 30%,#DB7038 0%,#C4552A 42%,#8E3716 100%);box-shadow:inset 0 0 0 2px #F7F3E826,inset 0 -40px 70px #0004,0 40px 80px -30px #000c}
+#giro .visor:after{content:"";position:absolute;inset:0;border-radius:50%;z-index:-1;border:1px solid #D4F20A40;-webkit-mask:conic-gradient(#000 0 28%,#0000 28% 50%,#000 50% 78%,#0000 78%);mask:conic-gradient(#000 0 28%,#0000 28% 50%,#000 50% 78%,#0000 78%)}
+#giro small{display:block;color:#FF8A3D;font:600 11px Inter,Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:14px}
+#giro h2{margin:0;font:italic 800 clamp(44px,6.2vw,92px)/.88 "Barlow Condensed",B,Arial,sans-serif;color:#fff;text-transform:uppercase}
+#giro h2 em{font-style:italic;color:transparent;-webkit-text-stroke:1.5px #D4F20A}
+#giro p{max-width:430px;margin:20px 0 26px;color:#cfd8d0;font:400 15px/1.55 Inter,Arial,sans-serif}
+#giro .visor{position:relative;isolation:isolate;justify-self:center;width:min(100%,520px);aspect-ratio:1;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#giro .visor:active{cursor:grabbing}
+#giro canvas{width:100%;height:100%;display:block;filter:drop-shadow(0 18px 16px #0007)}
+#giro .pista{position:absolute;left:50%;bottom:-2%;transform:translateX(-50%);display:flex;align-items:center;gap:10px;padding:8px 14px;border-radius:99px;background:#07130Dcc;border:1px solid #D4F20A40;color:#D4F20A;font:600 11px Inter,Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;white-space:nowrap;pointer-events:none;transition:opacity .4s}
+#giro .pista svg{width:18px;height:18px}
+#giro .visor.tocado .pista{opacity:0}
+@media(max-width:760px){#giro{grid-template-columns:1fr;padding:44px 6% 30px;}#giro .visor{width:min(100%,340px)}.deportes{padding-bottom:20px!important}#giro p{margin:14px 0 18px}}
+@media(prefers-reduced-motion:no-preference){
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.rv.izq{transform:translateX(-34px)}.rv.der{transform:translateX(34px)}
+.rv.in{opacity:1;transform:none}
+}
+.deportes{padding-bottom:36px}</style><svg width="0" height="0" style="position:absolute"><filter id="paper" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -5 -5 -5 14.8 0"/></filter></svg>
 <header><a class="logo" href="#"><img class="marca marcah" src="../../img/casasport_horizontal_color.svg" alt="Casa SPORT · Tienda de tenis y pádel"></a><nav><a href="#tienda" onclick="render()">Tienda</a><a href="#tienda" onclick="render(-1)">Tenis</a><a href="#tienda" onclick="render(7)">Pádel</a><a href="#club">Contacto</a></nav><button class=dark onclick="cart()">Carrito　<span id=count>0</span></button></header>
 <div class=hero>
  <div class=copy><small>Tienda oficial　 /　 Club de Tenis Casa Terracota</small><h1>TODO PARA<br><em>TU JUEGO</em></h1><p>Tenis y pádel　 /　 Tilki, Yonex, Babolat, Nox y más</p><a class=cta href="#tienda" onclick="render()">Ver la tienda ↗</a></div>
@@ -187,7 +216,7 @@ th{background:#0d2a1e}th,td{border-color:#1b3a2b}
 </div>
 <div class=score><span>Marca destacada · Tilki</span><span>Victoria · La Araucanía</span><span>Tenis y pádel</span><span>Pago por transferencia</span></div>
 <div class=deportes><a href="#tienda" onclick="render(-1)" class="dep tenis"><small>Raquetas · Pelotas · Zapatillas · Cuerdas</small><b>TENIS</b><span>Ver todo tenis ↗</span></a><a href="#tienda" onclick="render(7)" class="dep padel"><small>Palas · Pelotas · Zapatillas · Bolsos</small><b>PÁDEL</b><span>Ver todo pádel ↗</span></a></div>
-<section id=tienda><div class=row><h2>Comprar por categoría</h2><small id=total></small></div><div id=filters></div><div id=grid></div></section>
+<section id=giro aria-label="Vista 360 grados"><div class="txt rv izq"><small>Vista 360° · Modelado en 3D para Casa SPORT</small><h2>Míralo por<br><em>todos lados</em></h2><p>Gira la raqueta con el dedo o con el mouse. Así se pueden mostrar los productos estrella de la tienda: con calma y desde todos los ángulos.</p><a class=cta href="#tienda" onclick="render(1)">Ver raquetas ↗</a></div><div class="visor rv der" id=visor role=img aria-label="Raqueta y pelota Casa SPORT girando en 360 grados; arrastra o usa las flechas para girar"><canvas width=640 height=640></canvas><span class=pista><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 11A7.5 7.5 0 0 0 6 7.5M4.5 4v4h4M4.5 13A7.5 7.5 0 0 0 18 16.5M19.5 20v-4h-4"/></svg>Arrastra para girar</span></div></section><section id=tienda><div class=row><h2>Comprar por categoría</h2><small id=total></small></div><div id=filters></div><div id=grid></div></section>
 
 <section id=socios><div><small>Club · Beneficio de ejemplo</small><h2>Socios del club</h2>
 <p>Usa el cupón <b>CASA10</b> y recibe un 10 % de descuento en tu compra.</p></div>
@@ -206,6 +235,7 @@ th{background:#0d2a1e}th,td{border-color:#1b3a2b}
 <tr><td>#1046</td><td>Antonia S.</td><td>Mochila Yonex Team</td><td>$55.992</td><td><span>Pedido al proveedor</span></td></tr>
 <tr><td>#1045</td><td>Diego M.</td><td>Pelotas Tilki Zenit</td><td>$7.990</td><td><span>Entregado</span></td></tr>
 </tbody></table><a class=cta href="#tienda">Volver a la tienda →</a></section>
+
 <section id=club><figure class=clubfoto><img src="../../img/club_aerea_1.jpg" alt="Vista aérea de las dos canchas de arcilla del Club de Tenis Casa Terracota"><figcaption>Nuestras dos canchas de arcilla · Victoria</figcaption></figure><img class=clubseal src="../../img/logo_club.png" alt="Sello del Club de Tenis Casa Terracota · Victoria · Tenis en arcilla"><small>Victoria · La Araucanía</small><h2>Club de Tenis<br>Casa Terracota</h2><p>Dos canchas de arcilla en Victoria. Pide tu equipamiento a través del club.<br>Confirmamos disponibilidad y plazo de entrega antes del pago.</p><button class=cta onclick="show('WhatsApp','El número de contacto del club está pendiente de confirmación.')">Contactar por WhatsApp　↗</button></section>
 <footer><a href="#panel">Panel de pedidos</a>Desarrollado por Jesús Rojas · Lumius<a href="#">Volver arriba ↑</a></footer>
 <dialog id=d></dialog>
@@ -254,4 +284,22 @@ function confirmSlot(){
  show('Confirmar reserva',`<p>Cancha ${selection.dataset.court} · Arcilla</p><b>${dateAt(day).toLocaleDateString('es-CL',{dateStyle:'full'})} · ${selection.textContent}</b><p>Esta simulación no bloquea la cancha.</p><button class=cta onclick="show('Simulación completada','No se registró una reserva real.')">Confirmar simulación</button>`)
 }
 chooseDay(0)
+</script>
+<script>
+/* Aparición suave al hacer scroll + visor 360 (respeta prefers-reduced-motion) */
+(()=>{const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const io='IntersectionObserver'in window&&!calmo?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px',threshold:.06}):null;
+function marca(el,cls,d){if(!io||el.classList.contains('rv'))return;el.classList.add('rv');cls&&el.classList.add(cls);d&&el.style.setProperty('--d',d+'ms');io.observe(el)}
+function escanea(){document.querySelectorAll('.deportes .dep').forEach((e,i)=>marca(e,i?'der':'izq'));document.querySelectorAll('#tienda .row,#filters,#club>*').forEach((e,i)=>marca(e,'',(i%4)*70));document.querySelectorAll('#grid article').forEach((e,i)=>marca(e,'',(i%4)*60));if(io)document.querySelectorAll('#giro .rv:not(.in)').forEach(e=>io.observe(e));else document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'))}
+const r0=window.render;window.render=function(c){r0(c);escanea()};escanea();
+const v=document.getElementById('visor');if(!v)return;const cv=v.querySelector('canvas'),cx=cv.getContext('2d'),N=36,im=[];let f=0,listo=0,arr=false,x0=0,f0=0,auto=!calmo,visible=false,t0=0;
+function pinta(){const i=im[((Math.round(f)%N)+N)%N];if(i&&i.complete&&i.naturalWidth){cx.clearRect(0,0,640,640);cx.drawImage(i,0,0,640,640)}}
+function carga(){if(im.length)return;for(let k=0;k<N;k++){const g=new Image();g.decoding='async';g.onload=()=>{listo++;if(k==0||listo==N)pinta()};g.src='../../img/360/f'+String(k).padStart(2,'0')+'.webp';im.push(g)}}
+function paso(t){if(visible&&auto&&!arr&&listo==N&&t-t0>70){f=(f+1)%N;t0=t;pinta()}requestAnimationFrame(paso)}
+if('IntersectionObserver'in window){new IntersectionObserver(es=>es.forEach(e=>{visible=e.isIntersecting;if(visible)carga()}),{rootMargin:'300px'}).observe(v)}else{visible=true;carga()}
+v.addEventListener('pointerdown',e=>{arr=true;auto=false;x0=e.clientX;f0=f;v.classList.add('tocado');v.setPointerCapture(e.pointerId)});
+v.addEventListener('pointermove',e=>{if(!arr)return;f=f0-(e.clientX-x0)/9;pinta()});
+['pointerup','pointercancel'].forEach(n=>v.addEventListener(n,()=>{arr=false}));
+v.tabIndex=0;v.addEventListener('keydown',e=>{if(e.key=='ArrowLeft'||e.key=='ArrowRight'){auto=false;v.classList.add('tocado');f+=e.key=='ArrowLeft'?-1:1;pinta()}});
+requestAnimationFrame(paso)})();
 </script></html>
