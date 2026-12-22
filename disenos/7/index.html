@@ -172,6 +172,13 @@ th{background:#0d2a1e}th,td{border-color:#1b3a2b}
 .dep small{color:#D4F20A!important;font:600 11px Inter,Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
 .dep span{margin-top:12px;font:600 14px Inter,Arial,sans-serif;color:#D4F20A}
 @media(max-width:760px){.deportes{gap:10px;padding:18px 5% 0}.dep{min-height:150px;padding:16px}.dep b{font-size:46px}.dep small{font-size:8px;letter-spacing:1px}.dep span{font-size:12px}}
+
+#club{display:grid!important;grid-template-columns:1fr 1.25fr;grid-auto-flow:dense;gap:10px 56px;align-items:center;margin-top:0!important}
+#club>*{grid-column:1}
+#club .clubfoto{grid-column:2;grid-row:1/span 8;margin:0;position:relative}
+#club .clubfoto img{float:none!important;width:100%!important;margin:0!important;display:block;border-radius:10px!important;aspect-ratio:16/10;object-fit:cover;box-shadow:0 24px 60px #0008}
+#club .clubfoto figcaption{position:absolute;left:14px;bottom:14px;background:#07130Dcc;color:#D4F20A;font:600 11px Inter,Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:8px 12px;border-radius:4px}
+@media(max-width:760px){#club{grid-template-columns:1fr}#club .clubfoto{grid-column:1;grid-row:auto;margin-bottom:18px}}
 </style><svg width="0" height="0" style="position:absolute"><filter id="paper" color-interpolation-filters="sRGB"><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -5 -5 -5 14.8 0"/></filter></svg>
 <header><a class="logo" href="#"><img class="marca marcah" src="../../img/casasport_horizontal_color.svg" alt="Casa SPORT · Tienda de tenis y pádel"></a><nav><a href="#tienda" onclick="render()">Tienda</a><a href="#tienda" onclick="render(-1)">Tenis</a><a href="#tienda" onclick="render(7)">Pádel</a><a href="#club">Contacto</a></nav><button class=dark onclick="cart()">Carrito　<span id=count>0</span></button></header>
 <div class=hero>
@@ -199,7 +206,7 @@ th{background:#0d2a1e}th,td{border-color:#1b3a2b}
 <tr><td>#1046</td><td>Antonia S.</td><td>Mochila Yonex Team</td><td>$55.992</td><td><span>Pedido al proveedor</span></td></tr>
 <tr><td>#1045</td><td>Diego M.</td><td>Pelotas Tilki Zenit</td><td>$7.990</td><td><span>Entregado</span></td></tr>
 </tbody></table><a class=cta href="#tienda">Volver a la tienda →</a></section>
-<section id=club><img class=clubseal src="../../img/logo_club.png" alt="Sello del Club de Tenis Casa Terracota · Victoria · Tenis en arcilla"><small>Victoria · La Araucanía</small><h2>Club de Tenis<br>Casa Terracota</h2><p>Dos canchas de arcilla en Victoria. Pide tu equipamiento a través del club.<br>Confirmamos disponibilidad y plazo de entrega antes del pago.</p><button class=cta onclick="show('WhatsApp','El número de contacto del club está pendiente de confirmación.')">Contactar por WhatsApp　↗</button></section>
+<section id=club><figure class=clubfoto><img src="../../img/club_aerea_1.jpg" alt="Vista aérea de las dos canchas de arcilla del Club de Tenis Casa Terracota"><figcaption>Nuestras dos canchas de arcilla · Victoria</figcaption></figure><img class=clubseal src="../../img/logo_club.png" alt="Sello del Club de Tenis Casa Terracota · Victoria · Tenis en arcilla"><small>Victoria · La Araucanía</small><h2>Club de Tenis<br>Casa Terracota</h2><p>Dos canchas de arcilla en Victoria. Pide tu equipamiento a través del club.<br>Confirmamos disponibilidad y plazo de entrega antes del pago.</p><button class=cta onclick="show('WhatsApp','El número de contacto del club está pendiente de confirmación.')">Contactar por WhatsApp　↗</button></section>
 <footer><a href="#panel">Panel de pedidos</a>Desarrollado por Jesús Rojas · Lumius<a href="#">Volver arriba ↑</a></footer>
 <dialog id=d></dialog>
 <script>
